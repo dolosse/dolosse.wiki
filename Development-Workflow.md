@@ -369,7 +369,7 @@ git push origin feature-[descriptor]
 ```
 
 ### Step 8 - Create a PR
-Once you're happy with your changes you can create a pull request. Make sure that you are requesting to merge your changes into `spaulaus/paass-laughing-conqueror/dev`.
+Once you're happy with your changes you can create a pull request. Make sure that you are requesting to merge your changes into `spaulaus/dolosse/dev`.
 ![Pull Request Example](https://raw.githubusercontent.com/wiki/spaulaus/paass-laughing-conqueror/pics/pull-request-example.png)
 
 [![Analytics](https://beaconimagepaass.appspot.com/UA-116276466-2/wiki/developer-handbook/git-workflow?pixel)](https://github.com/spaulaus/ga-beacon)
