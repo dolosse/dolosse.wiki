@@ -1,6 +1,6 @@
 **[Joel Marshall](https://github.com/joelmdev), CEO, [Tusk Software](https://tusksoft.com) graciously provided this document under the MIT License.**
 
-You can obtain the git scripts described in this document from his [official repository](https://github.com/joelmdev/gitscripts). 
+You can obtain the git scripts described in this document from my forked [repo](https://github.com/spaulaus/gitscripts). 
 
 # Important Information
 I have done some formatting and editing, but the core tenants of the workflow are identical to the original. Joel designed this workflow for single repository use. I've broken this guide into two parts: [Collaborators](#collaborator-workflow) and [Forks](#fork-workflow). <!-- That sounds like some kind of hillbilly game...--> The biggest difference between the two is that Forks will be unable to take advantage of the gitscripts described above. 
