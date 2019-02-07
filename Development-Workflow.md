@@ -312,7 +312,7 @@ Just go to the main repository page and click the fork button at the top. You sh
 ### Step 2 - Add the upstream repository
 We'll now add the upstream repository as a remote. This will allow you to keep your feature branches up-to-date with changes in dev. 
 ```bash
-git remote add upstream https://github.com/spaulaus/paass-laughing-conqueror.git
+git remote add upstream https://github.com/spaulaus/dolosse.git
 git fetch --all --prune
 ```
 The fetch command will get all the remote branches for you. 
