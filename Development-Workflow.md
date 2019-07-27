@@ -1,12 +1,11 @@
-**[Joel Marshall](https://github.com/joelmdev), CEO, [Tusk Software](https://tusksoft.com) graciously provided this document under the MIT License.**
+## Introduction
+We base our workflow on two blogs posted [here](http://blog.hasmanythrough.com/2008/12/18/agile-git-and-the-story-branch-pattern) and [here](http://reinh.com/blog/2009/03/02/a-git-workflow-for-agile-teams.html). These posts detail the advantages of this workflow. I will not reiterate them here. You can obtain the scripts described in this document from [here](https://github.com/spaulaus/gitscripts). 
 
-You can obtain the git scripts described in this document from my forked [repo](https://github.com/spaulaus/gitscripts). 
-
-# Important Information
-I have done some formatting and editing, but the core tenants of the workflow are identical to the original. Joel designed this workflow for single repository use. I've broken this guide into two parts: [Collaborators](#collaborator-workflow) and [Forks](#fork-workflow). <!-- That sounds like some kind of hillbilly game...--> The biggest difference between the two is that Forks will be unable to take advantage of the gitscripts described above. 
-
-# Overview
-The objective of this document is to outline a workflow which will allow multiple developers to develop disparate features simultaneously while keeping version control history as linear as possible and promoting cohesive change sets represented by individual branches. If followed correctly the branching and merging strategies outlined here will ease continuous integration of new feature development into the code base and allow for bugs to be tackled and pushed to production with a minimum of friction. Features can be developed and deployed independent of their development timeline.
+In the following sections, we outline a workflow that allows multiple developers to develop parallel features. We strive to keep version control history as linear as possible. We promote cohesive change sets represented by individual branches. This branching and merging strategy will 
+1. ease continuous integration of new features,
+2. allow for bugs to be tackled,
+3. reduce bottlenecks getting working code to production,
+4. and allow re-prioritization of features within the workflow. 
 
 # Important Points About this Workflow
 This workflow differs significantly from the way many developers are used to using Git. While there is a learning curve for the individual developer, adhering to the process benefits for the team in terms of ease of code review, compatibility with Continuous Deployment techniques, and readability of development history. It is very important to follow this process precisely, and there are several steps that are easy to overlook when first learning the steps of the workflow. The following points are covered in detail in various sections of this document, but are listed here for emphasis due to their importance to this workflow process.
