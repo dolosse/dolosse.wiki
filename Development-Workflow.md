@@ -29,7 +29,6 @@ this workflow. If you are not comfortable resolving conflicts, contact the relea
 (see point #1)
 4. Always `git fetch` and `git rebase –p` master onto itself before merging your feature branch. 
 (see point #1) 
-5. Always use the `--no-ff` flag when merging features into the master.  `git merge --no-ff feature/myNewFeature`
 6. Rebase your feature branches onto master daily. This prevents stale branches and eases merge 
 conflict resolution.
 
