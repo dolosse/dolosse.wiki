@@ -35,11 +35,11 @@ conflict resolution.
 
 ## Branches
 ### Branch Summaries
-| Name                                | Allowed Branches | Merge Into | Direct Commits? |
-|-------------------------------------|------------------|------------|-----------------|
-| master                              | feature/bug      | N/A        | No              |
-| feature/<github_id>-<short-summary> | None             | master     | Yes             |
-| bug/<github_id>-<short-summary>     | None             | master     | Yes             |
+| Name                                    | Allowed Branches | Merge Into | Direct Commits? |
+|-----------------------------------------|------------------|------------|-----------------|
+| master                                  | feature/bug      | N/A        | No              |
+| feature/\<github_id\>-\<short-summary\> | None             | master     | Yes             |
+| bug/\<github_id\>-\<short-summary\>     | None             | master     | Yes             |
 
 ### master
 Tested, Production ready code. Successful builds from the HEAD of this branch deploy to production. 
