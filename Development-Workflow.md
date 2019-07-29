@@ -103,7 +103,7 @@ When ready for review, push the code to the remote repository.
 git push -u origin feature/<github_id>-<short-summary>
 ```
 ### 5. Ensure that all CI tests pass
-Ensure that all CI tests pass. If any of the tests fail, then return to step 3.
+Ensure that all CI tests pass. If any of the tests fail, then return to step 3.  
 ![](https://travis-ci.org/dolosse/dolosse.svg?branch=master)
 ### 6. Create a PR
 Once the CI checks pass, create a pull request. Make sure that you are requesting
